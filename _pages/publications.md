@@ -7,6 +7,15 @@ years: [2026, 2025, 2024, 2023, 2022, 2021, 2020, 2019]
 nav: true
 ---
 
+<style>
+/* Match Research's standard list typography and spacing. */
+.publications { margin-top: 0; }
+.publications .bibliography-year { margin: 0 0 0.5rem; }
+.publications ol.bibliography { margin: 0 0 1rem; }
+.publications ol.bibliography > li { font-size: inherit; line-height: inherit; margin-bottom: 0; }
+.publications .publication-entry { font-size: inherit; line-height: inherit; }
+</style>
+
 [[Google scholar](https://scholar.google.com/citations?hl=zh-CN&user=v4JiSqsAAAAJ)] | [[DBLP](https://dblp.org/pid/61/7717.html)] | [[View by topic](https://chanllon.github.io/research/)]
 
 #### Preprints
