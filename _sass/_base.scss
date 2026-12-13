@@ -569,3 +569,24 @@ html.transition *:after {
   font-size: 0.875rem;
   padding-top: 0.25rem;
 }
+
+
+/* Updates article emphasis */
+.scholat-article strong,
+.scholat-article b {
+  font-weight: 700;
+}
+
+.scholat-article span,
+.scholat-article strong,
+.scholat-article em {
+  color: inherit;
+}
+
+
+/* Updates article title */
+.updates-article .post-title {
+  font-family: "Microsoft YaHei", "Noto Sans CJK SC", "SimHei", sans-serif;
+  font-weight: 700;
+  color: #111;
+}

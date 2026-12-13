@@ -1,0 +1,11 @@
+<style>
+.updates-list { list-style: none; padding: 0; }
+.updates-list li { padding: 0.7em 0; border-bottom: 1px solid #ececec; }
+.updates-date { color: #777; white-space: nowrap; margin-right: 0.7em; }
+.updates-pin { display: inline-block; color: #b23154; background: #fff0f3; border-radius: 3px; font-size: .8em; padding: 0 .4em; margin-right: .5em; }
+</style>
+<ul class="updates-list">
+{% for item in site.data.updates %}
+<li>{% if item.pinned %}<span class="updates-pin">置顶</span>{% endif %}<span class="updates-date">{{ item.date }}</span><a href="{{ item.url | relative_url }}">{{ item.title | escape }}</a></li>
+{% endfor %}
+</ul>

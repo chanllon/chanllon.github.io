@@ -52,6 +52,10 @@ var _hmt = _hmt || [];
             </a>
           </li>
           {% endif %}
+          <!-- Updates -->
+          <li class="nav-item {% if page.url contains '/updates/' %}active{% endif %}">
+            <a class="nav-link" href="{{ '/updates/' | relative_url }}">Updates</a>
+          </li>
           <!-- Other pages -->
           {% assign sorted_pages = site.pages | sort: "title" %}
           {% for p in sorted_pages %}
