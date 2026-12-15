@@ -11,7 +11,7 @@ nav: true
 /* Match Research's standard list typography and spacing. */
 .publications { margin-top: 0; }
 .publications .bibliography-year { margin: 0 0 0.5rem; }
-.publications ol.bibliography { margin: 0 0 1rem; }
+.publications ol.bibliography { list-style: disc outside; padding-left: 40px; margin: 0 0 1rem; }
 .publications ol.bibliography > li { font-size: inherit; line-height: inherit; margin-bottom: 0; }
 .publications .publication-entry { font-size: inherit; line-height: inherit; }
 </style>
@@ -20,8 +20,8 @@ nav: true
 
 #### Preprints
 
-- Reproducible Vision-Language Models Meet Concepts Out of Pre-Training. Ziliang Chen, Xin Huang, Xiaoxuan Fan, Keze Wang, Yuyu Zhou, Quanlong Guan, Liang Lin. [[arxiv](https://arxiv.org/)]
-- Automatic Verification of Linear Integer Planning Programs via Forgetting in LIAUPF. Liangda Fang, Shikang Chen, Xiaoman Wang, Xiaoyou Lin, Chenyi Zhang, Qingliang Chen, Quanlong Guan∗, Kaile Su†.
+- <strong style="font-weight: 700 !important;">Reproducible Vision-Language Models Meet Concepts Out of Pre-Training.</strong> Ziliang Chen, Xin Huang, Xiaoxuan Fan, Keze Wang, Yuyu Zhou, <strong style="font-weight: 700 !important;">Quanlong Guan</strong>, Liang Lin. [[arxiv](https://arxiv.org/)]
+- <strong style="font-weight: 700 !important;">Automatic Verification of Linear Integer Planning Programs via Forgetting in LIAUPF.</strong> Liangda Fang, Shikang Chen, Xiaoman Wang, Xiaoyou Lin, Chenyi Zhang, Qingliang Chen, <strong style="font-weight: 700 !important;">Quanlong Guan</strong>∗, Kaile Su†.
 - [[Doi](https://dl.acm.org/doi/abs/10.1145/3511808.3557096)] [[code](https://github.com/chanllon)]
 
 #### Selected Papers
