@@ -1,6 +1,6 @@
 ---
 layout: page
-title: Updates
+title: "Our Team's News and Updates"
 permalink: /updates/
 nav: false
 ---
